@@ -1,4 +1,4 @@
-Small Windows tools and a Chrome extension. The tools are free, a single exe each, and written in Rust.
+Small Windows tools and two Chrome extensions. The tools are free, a single exe each, and written in Rust.
 
 [gloom](https://github.com/illusiveo/gloom) fades whatever sits still on your screen to black, so your OLED doesn't burn in.
 
@@ -10,6 +10,8 @@ Small Windows tools and a Chrome extension. The tools are free, a single exe eac
 
 [notmywifi](https://github.com/illusiveo/notmywifi) shows if lag comes from your Wi-Fi, your ISP or the server.
 
-[dustytabs](https://github.com/illusiveo/dustytabs) is the extension. It makes your old tabs dusty until you wipe them clean.
+[peepers](https://github.com/illusiveo/peepers) is an extension that gives every company tracking you a pair of eyes.
+
+[dustytabs](https://github.com/illusiveo/dustytabs) is an extension that makes your old tabs dusty until you wipe them clean.
 
 If something's broken or gives you a wrong answer, open an issue on that project.
