@@ -1,17 +1,9 @@
-# illusiveo
+Small Windows tools, mostly for gaming. All of them are free, a single exe, and written in Rust.
 
-Small, fast tools for Windows and PC gaming. Each one answers a single question, in plain words.
+[tabbedout](https://github.com/illusiveo/tabbedout) tells you which program kicked you out of your game.
 
-| Project | The question it answers |
-|---|---|
-| [**tabbedout**](https://github.com/illusiveo/tabbedout) | What just kicked me out of my game? |
-| [**nerfed**](https://github.com/illusiveo/nerfed) | Is your PC running at the speed you paid for? |
-| [**notmywifi**](https://github.com/illusiveo/notmywifi) | Is the lag your Wi-Fi, your ISP or the server? |
+[nerfed](https://github.com/illusiveo/nerfed) checks if your PC runs at the speed you paid for.
 
-**What they have in common**
+[notmywifi](https://github.com/illusiveo/notmywifi) shows if lag comes from your Wi-Fi, your ISP or the server.
 
-- One small `.exe`, with nothing to install and no admin rights
-- No accounts, ads or telemetry
-- Free and open source, written in Rust
-
-Found a bug or a wrong result? Open an issue on the project. Ideas for the next tool are welcome there too.
+If something's broken or gives you a wrong answer, open an issue on that project.
