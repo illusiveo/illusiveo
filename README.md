@@ -4,6 +4,8 @@ Small Windows tools and two Chrome extensions. The tools are free, a single exe 
 
 [mousetrap](https://github.com/illusiveo/mousetrap) puts fake password files on your PC and catches whatever opens them.
 
+[robme](https://github.com/illusiveo/robme) plays burglar on your own PC and shows what a password stealer would find.
+
 [whobeeped](https://github.com/illusiveo/whobeeped) tells you which program made that random sound.
 
 [tabbedout](https://github.com/illusiveo/tabbedout) tells you which program kicked you out of your game.
