@@ -2,6 +2,8 @@ Small Windows tools and two Chrome extensions. The tools are free, a single exe 
 
 [gloom](https://github.com/illusiveo/gloom) fades whatever sits still on your screen to black, so your OLED doesn't burn in.
 
+[mousetrap](https://github.com/illusiveo/mousetrap) puts fake password files on your PC and catches whatever opens them.
+
 [whobeeped](https://github.com/illusiveo/whobeeped) tells you which program made that random sound.
 
 [tabbedout](https://github.com/illusiveo/tabbedout) tells you which program kicked you out of your game.
