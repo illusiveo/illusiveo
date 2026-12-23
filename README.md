@@ -2,6 +2,8 @@ Small Windows tools and two Chrome extensions. The tools are free, a single exe 
 
 [gloom](https://github.com/illusiveo/gloom) fades whatever sits still on your screen to black, so your OLED doesn't burn in.
 
+[norefunds](https://github.com/illusiveo/norefunds) prints a shop receipt of your day on the PC.
+
 [mousetrap](https://github.com/illusiveo/mousetrap) puts fake password files on your PC and catches whatever opens them.
 
 [robme](https://github.com/illusiveo/robme) plays burglar on your own PC and shows what a password stealer would find.
