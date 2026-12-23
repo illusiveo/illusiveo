@@ -1,4 +1,6 @@
-Small Windows tools, mostly for gaming. All of them are free, a single exe, and written in Rust.
+Small Windows tools. All of them are free, a single exe, and written in Rust.
+
+[gloom](https://github.com/illusiveo/gloom) fades whatever sits still on your screen to black, so your OLED doesn't burn in.
 
 [tabbedout](https://github.com/illusiveo/tabbedout) tells you which program kicked you out of your game.
 
